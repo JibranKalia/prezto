@@ -55,6 +55,8 @@ path=(
   $path
 )
 
+[[ -r "$HOME/.zsh/env/mise.zsh" ]] && source "$HOME/.zsh/env/mise.zsh"
+
 #
 # Less
 #
